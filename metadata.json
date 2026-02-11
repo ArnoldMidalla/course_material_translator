@@ -1,0 +1,5 @@
+{
+  "name": "StudyFlow AI",
+  "description": "An all-in-one AI-powered course study platform that transforms PDFs into interactive study guides, quizzes, flashcards, and concept maps using Gemini 3.",
+  "requestFramePermissions": []
+}
